@@ -118,7 +118,7 @@ The objective was to simulate a corporate-grade end-to-end data analytics workfl
 
 ## 📬 Contact
 Aftab Aalam  
-[[Your LinkedIn Profile]](https://www.linkedin.com/in/aftab-aalam-38b1601b2/)]  
+[[LinkedIn Profile](https://www.linkedin.com/in/aftab-aalam-38b1601b2/)]  
 
 ---
 
