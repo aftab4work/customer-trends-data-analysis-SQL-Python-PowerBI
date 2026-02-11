@@ -1,17 +1,25 @@
-# Data Analytics Project: [Your Project Name]
+# Data Analytics Project: Customer Behavior Data Analyst Portfolio Project
 
 ## 📌 Overview
 This end-to-end data analytics project demonstrates the complete workflow from raw data to actionable insights. The project involves data extraction, cleaning, exploratory analysis, SQL querying, and interactive visualization—culminating in a professional Power BI dashboard and a presentation generated via Gamma.
 
-The objective was to [briefly describe the business problem or goal, e.g., "analyze sales performance to identify revenue growth opportunities"].
+The objective was to simulate a corporate-grade end-to-end data analytics workflow, demonstrating the ability to translate raw data into strategic business intelligence by:
+
+✅ Data Preparation,Modeling & Exploratory Data Analysis (Python): Clean and transform the raw dataset for analysis.
+
+✅ Data Analysis (SQL): Simulate business transactions, and run queries to extract insights on customer segments, loyalty, and purchase drivers.
+
+✅ Visualization & Insights (Power BI): Build an interactive dashboard that highlights key patterns and trends, enabling stakeholders to make data-driven decisions.
+
+✅ Report and Presentation: Write a clear project report summarizing your key findings and business recommendations. Prepare a presentation that visually communicates insights and actionable recommendations to stakeholders..
 
 ---
 
 ## 📁 Dataset
-- **Source**: [Name of source, e.g., Kaggle, company database, public dataset]
-- **Format**: CSV / Excel / SQL dump
-- **Size**: [Number of rows, columns]
-- **Description**: [Brief explanation of what the data represents, e.g., "Transactional data from an e-commerce platform including order date, product category, customer location, and revenue."]
+- **Source**: Pulic Dataset
+- **Format**: CSV 
+- **Size**: Row - 3900 , Column - 19
+- **Description**: End-to-end data analytics project demonstrates the complete workflow from raw data to actionable insights.
 
 ---
 
@@ -21,8 +29,7 @@ The objective was to [briefly describe the business problem or goal, e.g., "anal
 | **Python** | Data loading, cleaning, and EDA |
 | **PostgreSQL / MySQL / SQL Server** | Querying and data manipulation |
 | **Power BI** | Interactive dashboard creation |
-| **Gamma** | PPT-style report generation |
-| **Jupyter Notebook / VS Code** | Development environment |
+| **Jupyter Notebook** | Development environment |
 
 ---
 
@@ -43,7 +50,7 @@ The objective was to [briefly describe the business problem or goal, e.g., "anal
 - Documented initial insights
 
 ### 4. SQL Analysis
-- Imported cleaned data into PostgreSQL / MySQL / SQL Server
+- Imported cleaned data into PostgreSQL
 - Wrote advanced SQL queries using:
   - Aggregations (`GROUP BY`, `SUM`, `AVG`)
   - Joins and subqueries
@@ -74,10 +81,9 @@ The objective was to [briefly describe the business problem or goal, e.g., "anal
 ---
 
 ## 🔍 Key Results & Insights
-- **Insight 1**: [e.g., Sales peak during Q4, driven by Product Category X]
-- **Insight 2**: [e.g., Region Y contributes 40% of total revenue]
-- **Insight 3**: [e.g., Repeat customers generate 2x more revenue than new customers]
-- **Recommendation**: [e.g., Increase marketing spend in high-growth regions]
+- **Insight 1**: [What is the revenue contribution of each age group?]
+- **Insight 2**: [Are customers who are repeat buyers (more than 5 previous purchases) also likely to subscribe?]
+- **Insight 3**: [Do subscribed customers spend more? Compare average spend and total revenue between subscribers and non-subscribers.]
 
 ---
 
@@ -87,7 +93,7 @@ The objective was to [briefly describe the business problem or goal, e.g., "anal
 - Python 3.x installed
 - Required libraries: `pandas`, `numpy`, `matplotlib`, `seaborn`, `sqlalchemy`
 - Power BI Desktop (free version)
-- Access to PostgreSQL / MySQL / SQL Server
+- Access to PostgreSQL
 
 ### Steps
 1. Clone the repository  
@@ -108,4 +114,12 @@ The objective was to [briefly describe the business problem or goal, e.g., "anal
 
 ---
 
-## 📁 Repository Structure
+---
+
+## 📬 Contact
+Aftab Aalam  
+[[Your LinkedIn Profile]](https://www.linkedin.com/in/aftab-aalam-38b1601b2/)]  
+
+---
+
+*This project is part of my data analytics portfolio and demonstrates proficiency in Python, SQL, data visualization, and business storytelling.*
